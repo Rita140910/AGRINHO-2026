@@ -1,0 +1,80 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f2fff2;
+    color: #1b3d1b;
+    transition: 0.3s;
+}
+
+header {
+    background: #1f6f3b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero {
+    text-align: center;
+    padding: 40px;
+    background: linear-gradient(#2ecc71, #1f6f3b);
+    color: white;
+}
+
+.card {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 80%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+button {
+    background: #2ecc71;
+    border: none;
+    padding: 10px;
+    margin: 5px;
+    cursor: pointer;
+    color: white;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #27ae60;
+}
+
+input, textarea {
+    width: 90%;
+    padding: 10px;
+    margin: 5px 0;
+}
+
+textarea {
+    height: 80px;
+}
+
+#infoBox {
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    background: #f0fff0;
+}
+
+#infoBox img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* DARK MODE */
+.dark {
+    background: #0f1f0f;
+    color: #dfffe0;
+}
+
+.dark .card {
+    background: #1c2f1c;
+}
+
+.dark #infoBox {
+    background: #1f3a1f;
+}

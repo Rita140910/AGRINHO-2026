@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte - Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌱 Agro Forte</h1>
+    <p>Futuro Sustentável no Campo</p>
+
+    <button onclick="alternarModo()">🌙 Modo Claro/Escuro</button>
+</header>
+
+<section class="hero">
+    <h2>Educação e tecnologia no agronegócio</h2>
+    <p>Aprenda sobre sustentabilidade com imagens e interações.</p>
+</section>
+
+<!-- MENU INTERATIVO -->
+<section class="card">
+    <h2>📚 Aprenda sobre o Agro</h2>
+
+    <button onclick="mostrarInfo('agua')">💧 Água</button>
+    <button onclick="mostrarInfo('solo')">🌱 Solo</button>
+    <button onclick="mostrarInfo('energia')">☀️ Energia</button>
+    <button onclick="mostrarInfo('tecnologia')">🤖 Tecnologia</button>
+
+    <div id="infoBox"></div>
+</section>
+
+<!-- QUIZ -->
+<section class="card">
+    <h2>❓ Quiz Sustentável</h2>
+
+    <p id="pergunta"></p>
+
+    <div id="opcoes"></div>
+
+    <p id="resultado"></p>
+</section>
+
+<!-- CONTATO -->
+<section class="card">
+    <h2>📩 Contato</h2>
+
+    <p>Entre em contato conosco para saber mais sobre agricultura sustentável:</p>
+
+    <p><strong>Email:</strong> contato@agroforte.com</p>
+    <p><strong>Telefone:</strong> (41) 99999-9999</p>
+
+    <input type="text" placeholder="Seu nome">
+    <input type="email" placeholder="Seu email">
+    <textarea placeholder="Sua mensagem"></textarea>
+
+    <button onclick="enviarContato()">Enviar mensagem</button>
+
+    <p id="msgContato"></p>
+</section>
+
+<footer>
+    <p>&copy; 2026 Agro Forte - Futuro Sustentável</p>
+</footer>
+
+<script src="java.js"></script>
+</body>
+</html>
